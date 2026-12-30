@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="480" height="204" viewBox="0 0 480 204" role="img" aria-labelledby="title desc">
   <title id="title">ThinkDonk</title>
-  <desc id="desc">A terminal-style header. OpenCode plugins, MCP tools and skills.</desc>
+  <desc id="desc">AI Developer Tools · Agent Skills · Self-hosted Apps</desc>
   <style>
     text { font-family: ui-monospace, "Cascadia Code", "SFMono-Regular", Consolas, monospace; }
     .cursor { animation: blink 1s step-end 4; }
@@ -18,6 +18,6 @@
   <text x="24" y="107" fill="#65d6ce" font-size="30">&gt;</text>
   <text x="58" y="109" fill="#edf4fc" font-size="48" font-weight="600" letter-spacing="-1">ThinkDonk</text>
   <rect class="cursor" x="325" y="73" width="12" height="42" rx="1" fill="#65d6ce" />
-  <text x="24" y="154" fill="#a4b8cc" font-size="21">OpenCode plugins</text>
-  <text x="24" y="183" fill="#a4b8cc" font-size="21">MCP tools · Skills</text>
+  <text x="24" y="154" fill="#a4b8cc" font-size="21">AI Developer Tools</text>
+  <text x="24" y="183" fill="#a4b8cc" font-size="21">Agent Skills · Self-hosted Apps</text>
 </svg>
